@@ -1,0 +1,32 @@
+name: Build PODREAD installers
+on:
+  workflow_dispatch:
+  push:
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --windowed --name PODREAD-Setup --icon icon.ico PODREAD-Setup.pyw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PODREAD-Windows-exe
+          path: dist/PODREAD-Setup.exe
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --windowed --name PODREAD-Setup --icon icon.icns PODREAD-Setup.pyw
+      - run: ditto -c -k --keepParent dist/PODREAD-Setup.app PODREAD-Setup-Mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PODREAD-Mac-app
+          path: PODREAD-Setup-Mac.zip
