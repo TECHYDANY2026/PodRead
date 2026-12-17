@@ -5,10 +5,15 @@ PodRead is a fast, lightweight, and powerful desktop application designed to vie
 🌟 Key Features
 ------------------------------------------------------------------
 • 📄 Multi-Format Document Reader: Open and read PDF, Excel (.xlsx, .xls, .csv), and PowerPoint (.pptx, .ppt) files smoothly without lag.
+--------------------------------------------------------------------
 • ✏️ Built-in Document Editor: Make quick edits, annotate PDFs, tweak spreadsheet cells, and update presentation slides directly inside the app—no extra office suite required!
+-------------------------------------------------------------------
 • 📺 Wireless TV Casting: Cast your PDFs, spreadsheets, and slide decks straight to your Smart TV or casting device with a single click—perfect for meetings, classrooms, and home viewing.
+-------------------------------
 • ⚡ Lightweight & Fast: Engineered for speed with low memory usage, launching large files in seconds.
+------------------------
 • 🖥️ Cross-Platform Support: Available natively for both Windows and Debian/Ubuntu-based Linux distributions.
+---------------------------
 • 🌙 Clean, Modern Interface: Distraction-free reading mode with zoom controls, page thumbnails, and smooth navigation.
 ---------------------------------------------------------------------
 📂 Supported File Formats
