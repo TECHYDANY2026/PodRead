@@ -44,10 +44,9 @@ Grab the latest installer directly from this repository!
 🐧 Linux Installation (Debian / Ubuntu / Mint)
 -----------------------------------------------
 1. Download podread_1.6_all.deb from the repository files above.
-2. Open your terminal in the download folder and run
-----------------------------------------------------------------
-sudo dpkg -i podread_1.6_all.deb
-sudo apt-get install -f
+2. Open your terminal in the download folder and run:-
+ sudo dpkg -i podread_1.6_all.deb
+ sudo apt-get install -f
 ----------------------------------------------------------------
 3. Launch PodRead from your application menu or by typing podread in the terminal! 🚀
 ---------------------------
